@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T04:08:20Z",
+ "generated_at": "2026-11-30T04:15:39Z",
  "jobs": [
   {
    "id": "raa-veille",
@@ -42,9 +42,9 @@
    "etat": "ok",
    "detail": "",
    "depuis": "2026-11-17T16:07:17Z",
-   "dernier_run": "2026-11-30T04:00:32Z",
+   "dernier_run": "2026-11-30T04:10:32Z",
    "derniere_conclusion": "success",
-   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/46350517294"
+   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/46351557476"
   },
   {
    "id": "transports-dir-nord",
@@ -54,12 +54,12 @@
    "declencheur": "Cloudflare lab-crons, toutes les 10 min",
    "repo": "JulienDepelchin/classement-actifs-lille",
    "max_silence": "40m",
-   "etat": "echec",
-   "detail": "Dernier run : failure",
-   "depuis": "2026-11-30T04:08:20Z",
-   "dernier_run": "2026-11-30T04:00:32Z",
-   "derniere_conclusion": "failure",
-   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/46350517249"
+   "etat": "ok",
+   "detail": "",
+   "depuis": "2026-11-30T04:15:39Z",
+   "dernier_run": "2026-11-30T04:10:32Z",
+   "derniere_conclusion": "success",
+   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/46351557490"
   },
   {
    "id": "transports-ilevia",
@@ -72,9 +72,9 @@
    "etat": "ok",
    "detail": "",
    "depuis": "2026-11-19T17:45:38Z",
-   "dernier_run": "2026-11-30T04:00:32Z",
+   "dernier_run": "2026-11-30T04:10:31Z",
    "derniere_conclusion": "success",
-   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/46350517336"
+   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/46351557154"
   },
   {
    "id": "transports-ter",
@@ -87,7 +87,7 @@
    "etat": "ok",
    "detail": "",
    "depuis": "2026-11-12T18:15:27Z",
-   "dernier_run": "2026-11-30T04:00:32Z",
+   "dernier_run": "2026-11-30T04:10:31Z",
    "derniere_conclusion": "success",
    "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/46350517481"
   },
