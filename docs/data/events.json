@@ -1,6 +1,16 @@
 {
- "seq": 147,
+ "seq": 148,
  "events": [
+  {
+   "seq": 148,
+   "at": "2026-12-02T04:19:10Z",
+   "job": "veille-ja",
+   "label": "Veille TA Lille / CAA Douai",
+   "de": "inconnu",
+   "vers": "ok",
+   "detail": "",
+   "url": "https://github.com/JulienDepelchin/veille-ja/actions/runs/46686040578"
+  },
   {
    "seq": 147,
    "at": "2026-12-02T04:16:03Z",
