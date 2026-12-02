@@ -1,6 +1,16 @@
 {
- "seq": 146,
+ "seq": 147,
  "events": [
+  {
+   "seq": 147,
+   "at": "2026-12-02T04:16:03Z",
+   "job": "veille-ja",
+   "label": "Veille TA Lille / CAA Douai",
+   "de": "ok",
+   "vers": "inconnu",
+   "detail": "Lecture impossible : HTTP Error 502: Bad Gateway",
+   "url": null
+  },
   {
    "seq": 146,
    "at": "2026-12-01T11:31:11Z",
