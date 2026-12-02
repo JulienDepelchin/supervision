@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T23:46:09Z",
+ "generated_at": "2026-12-02T00:01:07Z",
  "jobs": [
   {
    "id": "raa-veille",
@@ -27,9 +27,9 @@
    "etat": "ok",
    "detail": "",
    "depuis": "2026-11-11T21:15:30Z",
-   "dernier_run": "2026-12-01T23:30:54Z",
+   "dernier_run": "2026-12-02T00:00:54Z",
    "derniere_conclusion": "success",
-   "dernier_url": "https://github.com/JulienDepelchin/veille-carburants/actions/runs/46770499889"
+   "dernier_url": "https://github.com/JulienDepelchin/veille-carburants/actions/runs/46775095411"
   },
   {
    "id": "transports-autoroutes",
@@ -42,9 +42,9 @@
    "etat": "ok",
    "detail": "",
    "depuis": "2026-11-17T16:07:17Z",
-   "dernier_run": "2026-12-01T23:40:54Z",
+   "dernier_run": "2026-12-02T00:00:54Z",
    "derniere_conclusion": "success",
-   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/46772064493"
+   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/46773582626"
   },
   {
    "id": "transports-dir-nord",
@@ -57,9 +57,9 @@
    "etat": "ok",
    "detail": "",
    "depuis": "2026-12-01T11:31:11Z",
-   "dernier_run": "2026-12-01T23:40:54Z",
+   "dernier_run": "2026-12-02T00:00:54Z",
    "derniere_conclusion": "success",
-   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/46772064270"
+   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/46773582416"
   },
   {
    "id": "transports-ilevia",
@@ -72,9 +72,9 @@
    "etat": "ok",
    "detail": "",
    "depuis": "2026-11-19T17:45:38Z",
-   "dernier_run": "2026-12-01T23:40:54Z",
+   "dernier_run": "2026-12-02T00:00:54Z",
    "derniere_conclusion": "success",
-   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/46772064137"
+   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/46773583078"
   },
   {
    "id": "transports-ter",
@@ -87,9 +87,9 @@
    "etat": "ok",
    "detail": "",
    "depuis": "2026-11-12T18:15:27Z",
-   "dernier_run": "2026-12-01T23:40:54Z",
+   "dernier_run": "2026-12-02T00:00:54Z",
    "derniere_conclusion": "success",
-   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/46770500174"
+   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/46773582692"
   },
   {
    "id": "veille-datagouv",
