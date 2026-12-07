@@ -1,6 +1,16 @@
 {
- "seq": 148,
+ "seq": 149,
  "events": [
+  {
+   "seq": 149,
+   "at": "2026-12-07T06:30:50Z",
+   "job": "transports-ilevia",
+   "label": "Poll Ilévia perturbations",
+   "de": "ok",
+   "vers": "inconnu",
+   "detail": "Lecture impossible : HTTP Error 502: Bad Gateway",
+   "url": null
+  },
   {
    "seq": 148,
    "at": "2026-12-02T04:19:10Z",
