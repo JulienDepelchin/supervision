@@ -1,6 +1,16 @@
 {
- "seq": 153,
+ "seq": 154,
  "events": [
+  {
+   "seq": 154,
+   "at": "2026-12-08T14:45:13Z",
+   "job": "transports-dir-nord",
+   "label": "Poll DIR Nord",
+   "de": "echec",
+   "vers": "ok",
+   "detail": "",
+   "url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/48084127647"
+  },
   {
    "seq": 153,
    "at": "2026-12-08T14:30:17Z",
