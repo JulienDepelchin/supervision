@@ -1,6 +1,16 @@
 {
- "seq": 158,
+ "seq": 159,
  "events": [
+  {
+   "seq": 159,
+   "at": "2026-12-18T04:15:17Z",
+   "job": "veille-carburants",
+   "label": "Alerte prix carburants",
+   "de": "ok",
+   "vers": "echec",
+   "detail": "Dernier run : failure",
+   "url": "https://github.com/JulienDepelchin/veille-carburants/actions/runs/50221315949"
+  },
   {
    "seq": 158,
    "at": "2026-12-10T05:15:12Z",
