@@ -1,6 +1,26 @@
 {
- "seq": 164,
+ "seq": 166,
  "events": [
+  {
+   "seq": 166,
+   "at": "2026-12-18T20:30:21Z",
+   "job": "transports-ter",
+   "label": "Poll TER temps réel",
+   "de": "echec",
+   "vers": "ok",
+   "detail": "",
+   "url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/50380513955"
+  },
+  {
+   "seq": 165,
+   "at": "2026-12-18T20:30:21Z",
+   "job": "transports-autoroutes",
+   "label": "Poll autoroutes",
+   "de": "echec",
+   "vers": "ok",
+   "detail": "",
+   "url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/50380513961"
+  },
   {
    "seq": 164,
    "at": "2026-12-18T20:15:38Z",
