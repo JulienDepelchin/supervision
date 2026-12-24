@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:28:19Z",
+ "generated_at": "2026-12-24T21:30:33Z",
  "jobs": [
   {
    "id": "raa-veille",
@@ -27,9 +27,9 @@
    "etat": "ok",
    "detail": "",
    "depuis": "2026-12-18T04:30:39Z",
-   "dernier_run": "2026-12-24T21:00:06Z",
+   "dernier_run": "2026-12-24T21:30:06Z",
    "derniere_conclusion": "success",
-   "dernier_url": "https://github.com/JulienDepelchin/veille-carburants/actions/runs/51666082978"
+   "dernier_url": "https://github.com/JulienDepelchin/veille-carburants/actions/runs/51670344281"
   },
   {
    "id": "transports-autoroutes",
@@ -42,7 +42,7 @@
    "etat": "ok",
    "detail": "",
    "depuis": "2026-12-18T20:30:21Z",
-   "dernier_run": "2026-12-24T21:20:06Z",
+   "dernier_run": "2026-12-24T21:30:06Z",
    "derniere_conclusion": "success",
    "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/51668957014"
   },
@@ -57,7 +57,7 @@
    "etat": "ok",
    "detail": "",
    "depuis": "2026-12-18T05:15:22Z",
-   "dernier_run": "2026-12-24T21:20:06Z",
+   "dernier_run": "2026-12-24T21:30:06Z",
    "derniere_conclusion": "success",
    "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/51668957050"
   },
@@ -72,7 +72,7 @@
    "etat": "ok",
    "detail": "",
    "depuis": "2026-12-07T06:45:51Z",
-   "dernier_run": "2026-12-24T21:20:06Z",
+   "dernier_run": "2026-12-24T21:30:06Z",
    "derniere_conclusion": "success",
    "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/51668957051"
   },
@@ -87,7 +87,7 @@
    "etat": "ok",
    "detail": "",
    "depuis": "2026-12-18T20:30:21Z",
-   "dernier_run": "2026-12-24T21:20:06Z",
+   "dernier_run": "2026-12-24T21:30:06Z",
    "derniere_conclusion": "success",
    "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/51668957063"
   },
