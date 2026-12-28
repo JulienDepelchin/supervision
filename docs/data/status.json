@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T20:45:51Z",
+ "generated_at": "2026-12-28T20:46:22Z",
  "jobs": [
   {
    "id": "raa-veille",
@@ -89,7 +89,7 @@
    "depuis": "2026-12-18T20:30:21Z",
    "dernier_run": "2026-12-28T20:40:46Z",
    "derniere_conclusion": "success",
-   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/52379575370"
+   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/52381272722"
   },
   {
    "id": "veille-datagouv",
