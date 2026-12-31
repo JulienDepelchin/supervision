@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:30:22Z",
+ "generated_at": "2026-12-31T10:38:21Z",
  "jobs": [
   {
    "id": "raa-veille",
@@ -29,7 +29,7 @@
    "depuis": "2026-12-18T04:30:39Z",
    "dernier_run": "2026-12-31T10:30:10Z",
    "derniere_conclusion": "success",
-   "dernier_url": "https://github.com/JulienDepelchin/veille-carburants/actions/runs/52944130665"
+   "dernier_url": "https://github.com/JulienDepelchin/veille-carburants/actions/runs/52948356291"
   },
   {
    "id": "transports-autoroutes",
@@ -44,7 +44,7 @@
    "depuis": "2026-12-18T20:30:21Z",
    "dernier_run": "2026-12-31T10:30:10Z",
    "derniere_conclusion": "success",
-   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/52946974761"
+   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/52948356253"
   },
   {
    "id": "transports-dir-nord",
@@ -59,7 +59,7 @@
    "depuis": "2026-12-18T05:15:22Z",
    "dernier_run": "2026-12-31T10:30:10Z",
    "derniere_conclusion": "success",
-   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/52946974686"
+   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/52948356124"
   },
   {
    "id": "transports-ilevia",
@@ -74,7 +74,7 @@
    "depuis": "2026-12-07T06:45:51Z",
    "dernier_run": "2026-12-31T10:30:10Z",
    "derniere_conclusion": "success",
-   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/52946974979"
+   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/52948356202"
   },
   {
    "id": "transports-ter",
@@ -89,7 +89,7 @@
    "depuis": "2026-12-18T20:30:21Z",
    "dernier_run": "2026-12-31T10:30:10Z",
    "derniere_conclusion": "success",
-   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/52946974676"
+   "dernier_url": "https://github.com/JulienDepelchin/classement-actifs-lille/actions/runs/52948356264"
   },
   {
    "id": "veille-datagouv",
