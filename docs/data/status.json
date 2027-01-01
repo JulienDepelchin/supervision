@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T16:00:26Z",
+ "generated_at": "2027-01-01T16:01:01Z",
  "jobs": [
   {
    "id": "raa-veille",
@@ -12,7 +12,7 @@
    "etat": "ok",
    "detail": "",
    "depuis": "2026-11-05T17:18:24Z",
-   "dernier_run": "2026-12-31T16:00:26Z",
+   "dernier_run": "2027-01-01T16:00:26Z",
    "derniere_conclusion": "success",
    "dernier_url": null
   },
@@ -29,7 +29,7 @@
    "depuis": "2026-12-18T04:30:39Z",
    "dernier_run": "2027-01-01T16:00:19Z",
    "derniere_conclusion": "success",
-   "dernier_url": "https://github.com/JulienDepelchin/veille-carburants/actions/runs/53159045936"
+   "dernier_url": "https://github.com/JulienDepelchin/veille-carburants/actions/runs/53162575326"
   },
   {
    "id": "transports-autoroutes",
